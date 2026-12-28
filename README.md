@@ -3,8 +3,8 @@
 Source code of the plugin in *Charlie Don't Surf*, the Vietnam mod for Sea Power: Hueys, OH-6, PBR, the LST that supports them, and napalm.
 
 - **Steam Workshop:** not published yet
-- **Version of the plugin:** Napalm 0.1.0 (not yet tested in the game)
-- **Requires:** Anchor Chain
+- **Version of the plugin:** Napalm 1.0.0
+- **Requires:** Keel (or Anchor Chain), and [PsyOps](https://github.com/bender2k2k/SeaPower-PsyOps) for the loudspeakers
 - **Napalm:** [docs/NAPALM.md](docs/NAPALM.md)
 
 This repository holds the source code of `Napalm.dll`, the only DLL of the mod. Aircraft, boats, bombs and missions are data files and are in the Workshop item. To play, use the Workshop: you do not need anything from here.
@@ -43,7 +43,7 @@ The DLL on the Workshop is the one this source gives. Its SHA-256:
 
 | Version | File | SHA-256 |
 |---|---|---|
-| none yet | | |
+| 1.0.0 | `Napalm.dll` | `44065e4335aebf61fda13841a8283bb67329fbf21770ab87fbbf2c6da7ee12af` |
 
 ## License
 

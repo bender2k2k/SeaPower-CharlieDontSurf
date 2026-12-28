@@ -10,7 +10,7 @@ namespace Napalm
     [BepInPlugin(Guid, Name, Version)]
     public class Plugin : BaseUnityPlugin
     {
-        public const string Guid = "com.silvio.seapower.napalm", Name = "Napalm", Version = "0.1.0";
+        public const string Guid = "com.silvio.seapower.napalm", Name = "Napalm", Version = "1.0.0";
         internal static ConfigEntry<bool> Enabled;
         internal static ConfigEntry<float> LandSeconds, WaterSeconds, BurnPower, FireScale;
         internal static ConfigEntry<string> BlastEffect, FireEffect;
