@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Napalm</AssemblyName>
+    <RootNamespace>Napalm</RootNamespace>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <!-- Listed one by one: the order of the files is part of a reproducible build. -->
+  <ItemGroup>
+    <Compile Include="AssemblyInfo.cs" />
+    <Compile Include="AnchorChainEntry.cs" />
+    <Compile Include="Strip.cs" />
+    <Compile Include="Fires.cs" />
+    <Compile Include="Plugin.cs" />
+  </ItemGroup>
+</Project>
